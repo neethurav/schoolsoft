@@ -19,8 +19,8 @@ http:
       // ==============================================================================
       // {
       //   "role": "1",
-      //   "login": "ADM2024001", // Admission No or Student ID
-      //   "password": "password123", // Password or PIN
+      //   "login": "ADM20260001", // Admission No or Student ID
+      //   "password": "password", // Password or PIN
 
       //   // Device Info (Optional)
       //   "fcm_token": "sample_fcm_token_student",
@@ -49,7 +49,7 @@ http:
       // ==============================================================================
       // {
       //   "role": "4",
-      //   "login": "9876543220", // Registered Mobile Number
+      //   "login": "9495871241", // Registered Mobile Number
       //   "password": "password", // Password or PIN
       //   "fcm_token": "sample_fcm_token_driver",
       //   "app_version": "1.0.0",
@@ -63,7 +63,7 @@ http:
       // ==============================================================================
       {
         "role": "5",
-        "login": "raveendran.neethu75@gmail.com", // Registered Mobile or Email
+        "login": "neethu03061995@gmail.com", // Registered Mobile or Email
         "password": "password", // Password
         "fcm_token": "sample_fcm_token_parent",
         "app_version": "1.0.0",
