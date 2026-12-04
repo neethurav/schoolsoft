@@ -33,16 +33,16 @@ http:
       // ==============================================================================
       // 2. TEACHER LOGIN (Uncomment to test)
       // ==============================================================================
-      {
-        "role": "2",
-        "login": "TCH001", // Teacher Code / Staff ID / Email
-        "password": "password", // Password or PIN
-        "fcm_token": "sample_fcm_token_teacher",
-        "app_version": "1.0.0",
-        "model": "iPhone14,2",
-        "model_name": "iPhone 13 Pro",
-        "model_version": "iOS 17.2"
-      }
+      // {
+      //   "role": "2",
+      //   "login": "TCH001", // Teacher Code / Staff ID / Email
+      //   "password": "password", // Password or PIN
+      //   "fcm_token": "sample_fcm_token_teacher",
+      //   "app_version": "1.0.0",
+      //   "model": "iPhone14,2",
+      //   "model_name": "iPhone 13 Pro",
+      //   "model_version": "iOS 17.2"
+      // }
 
       // ==============================================================================
       // 3. DRIVER LOGIN (Uncomment to test)
@@ -61,16 +61,16 @@ http:
       // ==============================================================================
       // 4. PARENT LOGIN (Uncomment to test)
       // ==============================================================================
-      // {
-      //   "role": "5",
-      //   "login": "jyothi@gmail.com", // Registered Mobile or Email
-      //   "password": "password", // Password
-      //   "fcm_token": "sample_fcm_token_parent",
-      //   "app_version": "1.0.0",
-      //   "model": "SM-S928B",
-      //   "model_name": "Samsung Galaxy S24 Ultra",
-      //   "model_version": "Android 14"
-      // }
+      {
+        "role": "5",
+        "login": "raveendran.neethu75@gmail.com", // Registered Mobile or Email
+        "password": "password", // Password
+        "fcm_token": "sample_fcm_token_parent",
+        "app_version": "1.0.0",
+        "model": "SM-S928B",
+        "model_name": "Samsung Galaxy S24 Ultra",
+        "model_version": "Android 14"
+      }
   auth: inherit
 
 settings:

@@ -12,10 +12,11 @@ http:
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 1|XawfnCScJbb2tQvLl2Zk5VYnpPO4ldKLBMBbFzYbbe92f328
+      value: Bearer 3|lg7GfNX5hnCfPE5sUCozBymaiAd9BvyZA2au7vtl94a1502b
   body:
     type: json
-    data: "\n\n"
+    data: |+
+      
 
 settings:
   encodeUrl: true

@@ -1,7 +1,7 @@
 info:
   name: Study Materials (Subject Notes & Uploads)
   type: folder
-  seq: 6
+  seq: 7
 
 request:
   auth: inherit

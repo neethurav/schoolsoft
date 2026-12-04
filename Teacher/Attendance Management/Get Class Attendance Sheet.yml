@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: https://neethu.astradevelops.in/school/public/api/teacher/attendance?class_id=1&section_id=2&date=2026-11-24
+  url: https://neethu.astradevelops.in/school/public/api/teacher/attendance?class_id=2&section_id=2&date=2026-11-24
   headers:
     - name: Accept
       value: application/json
@@ -15,7 +15,7 @@ http:
       value: Bearer 3|lg7GfNX5hnCfPE5sUCozBymaiAd9BvyZA2au7vtl94a1502b
   params:
     - name: class_id
-      value: "1"
+      value: "2"
       type: query
     - name: section_id
       value: "2"

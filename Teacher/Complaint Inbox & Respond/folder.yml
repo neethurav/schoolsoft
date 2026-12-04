@@ -1,7 +1,7 @@
 info:
   name: Complaint Inbox & Respond
   type: folder
-  seq: 7
+  seq: 8
 
 request:
   auth: inherit
