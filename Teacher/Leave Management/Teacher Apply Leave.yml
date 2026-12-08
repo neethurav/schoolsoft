@@ -17,10 +17,10 @@ http:
     type: json
     data: |-
       {
-        "leave_type_id": "1",
+        "leave_type_id": "4",
         "start_date": "2026-11-25",
         "end_date": "2026-11-26",
-        "reason": "Personal work"
+        "reason": "work"
       }
 
 settings:

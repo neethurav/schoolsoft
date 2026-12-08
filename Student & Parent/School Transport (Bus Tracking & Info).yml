@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: https://neethu.astradevelops.in/school/public/api/transport
+  url: https://neethu.astradevelops.in/school/public/api/transport?trip=drop
   headers:
     - name: Accept
       value: application/json
@@ -13,6 +13,10 @@ http:
       value: application/json
     - name: Authorization
       value: Bearer 1|XawfnCScJbb2tQvLl2Zk5VYnpPO4ldKLBMBbFzYbbe92f328
+  params:
+    - name: trip
+      value: drop
+      type: query
   body:
     type: json
     data: |
