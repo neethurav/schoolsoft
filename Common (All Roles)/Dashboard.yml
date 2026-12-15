@@ -5,14 +5,14 @@ info:
 
 http:
   method: GET
-  url: https://neethu.astradevelops.in/school/public/api/dashboard
+  url: https://neethu.astradevelops.in/school/public/api/dashboard/2
   headers:
     - name: Accept
       value: application/json
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 7|Vc5oN7uBUNAB0uaCc4268661
+      value: Bearer 23|H3jWNglWlSCcBE6P5c568e5a
   body:
     type: json
     data: |-

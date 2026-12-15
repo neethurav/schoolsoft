@@ -1,23 +1,23 @@
 info:
   name: Submit New Complaint
   type: http
-  seq: 17
+  seq: 16
 
 http:
   method: POST
-  url: https://neethu.astradevelops.in/school/public/api/complaint
+  url: https://neethu.astradevelops.in/school/public/api/add-complaint
   headers:
     - name: Accept
       value: application/json
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 1|XawfnCScJbb2tQvLl2Zk5VYnpPO4ldKLBMBbFzYbbe92f328
+      value: Bearer 40|KNf77Tkl91Z1pV0D823e3b1b
   body:
     type: json
     data: |-
       {
-        // "student_id": "1", // Required for Parent role, optional for Student
+        "student_id": "1", // Required for Parent role, optional for Student
         "category": "transport", // teacher_class | bullying_safety | transport | fees | facilities | other
         "teacher_id": "1",       // Teacher ID selected from form_meta dropdown
         "subject": "Bus arriving late",
