@@ -5,19 +5,20 @@ info:
 
 http:
   method: PUT
-  url: https://neethu.astradevelops.in/school/public/api/homework/1/complete
+  url: https://neethu.astradevelops.in/school/public/api/homework/complete
   headers:
     - name: Accept
       value: application/json
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 1|XawfnCScJbb2tQvLl2Zk5VYnpPO4ldKLBMBbFzYbbe92f328
+      value: Bearer 36|SogRmQEl0ahnX96I9fe5061c
   body:
     type: json
     data: |-
       {
-        "remarks": "Completed all 10 problems on notebook page 45"
+          "id": "1",
+          "remarks": "Completed all 10 problems on notebook page 45"
       }
 
 settings:

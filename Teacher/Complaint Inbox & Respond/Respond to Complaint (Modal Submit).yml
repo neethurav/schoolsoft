@@ -5,7 +5,7 @@ info:
 
 http:
   method: PUT
-  url: https://neethu.astradevelops.in/school/public/api/teacher/complaints/1
+  url: https://neethu.astradevelops.in/school/public/api/teacher/complaints/respond
   headers:
     - name: Accept
       value: application/json
@@ -17,6 +17,7 @@ http:
     type: json
     data: |-
       {
+        "id": "1",
         "status": "resolved", // "in_progress" or "resolved"
         "response": "Driver was spoken to and arrival time has been rectified."
       }

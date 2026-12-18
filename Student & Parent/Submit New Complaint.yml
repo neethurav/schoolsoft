@@ -5,7 +5,7 @@ info:
 
 http:
   method: POST
-  url: https://neethu.astradevelops.in/school/public/api/complaint
+  url: https://neethu.astradevelops.in/school/public/api/add-complaint
   headers:
     - name: Accept
       value: application/json

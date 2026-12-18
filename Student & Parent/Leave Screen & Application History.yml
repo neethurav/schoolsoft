@@ -5,17 +5,17 @@ info:
 
 http:
   method: GET
-  url: https://neethu.astradevelops.in/school/public/api/leave?month=10&year=2026
+  url: https://neethu.astradevelops.in/school/public/api/leave/1?month=12&year=2026
   headers:
     - name: Accept
       value: application/json
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 1|XawfnCScJbb2tQvLl2Zk5VYnpPO4ldKLBMBbFzYbbe92f328
+      value: Bearer 36|SogRmQEl0ahnX96I9fe5061c
   params:
     - name: month
-      value: "10"
+      value: "12"
       type: query
     - name: year
       value: "2026"

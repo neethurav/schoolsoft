@@ -12,16 +12,15 @@ http:
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 1|XawfnCScJbb2tQvLl2Zk5VYnpPO4ldKLBMBbFzYbbe92f328
+      value: Bearer 4|kUF1lY7Ff95HtTof86b0d056
   body:
     type: json
-    data: |+
-      
+    data: |-
       // ==========================================
       // 4. TIMETABLE
       // ==========================================
 
-      // 4.1 DEFAULT (Logged-in Student or Default Child)
+      // 4.1 DEFAULT (Logged-in Student, Default Child, or Logged-in Teacher)
       // GET {{base_url}}/timetable
 
       // 4.2 SPECIFIC DAY FILTER (e.g. Monday, Tuesday, etc.)
@@ -31,6 +30,11 @@ http:
       // GET {{base_url}}/timetable/2
       // GET {{base_url}}/timetable/2?day=Monday
 
+      // 4.4 TEACHER (Class Teacher -> Home Class by default | Subject-only Teacher -> Own Schedule)
+      // GET {{base_url}}/timetable
+      // GET {{base_url}}/timetable?day=Monday
+      // GET {{base_url}}/timetable?tab=teacher        (Class Teacher switching to own teaching periods)
+      // GET {{base_url}}/timetable?tab=home_class     (Class Teacher home class timetable)
 
 settings:
   encodeUrl: true

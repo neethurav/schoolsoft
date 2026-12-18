@@ -1,21 +1,21 @@
 info:
-  name: Approve Student Leave
+  name: Notices News & Events Detail(not used)
   type: http
-  seq: 2
+  seq: 3
 
 http:
-  method: PUT
-  url: https://neethu.astradevelops.in/school/public/api/teacher/student-leaves/11/approve
+  method: GET
+  url: https://neethu.astradevelops.in/school/public/api/notices/detail/holiday_5
   headers:
     - name: Accept
       value: application/json
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 3|lg7GfNX5hnCfPE5sUCozBymaiAd9BvyZA2au7vtl94a1502b
+      value: Bearer 4|kUF1lY7Ff95HtTof86b0d056
   body:
     type: json
-    data: ""
+    data: "// URL: {{base_url}}/notices (or {{base_url}}/notices/{student_id})"
 
 settings:
   encodeUrl: true
