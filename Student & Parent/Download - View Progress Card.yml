@@ -12,11 +12,15 @@ http:
     - name: Content-Type
       value: application/json
     - name: Authorization
+<<<<<<< HEAD
       value: Bearer 36|SogRmQEl0ahnX96I9fe5061c
   params:
     - name: term_id
       value: "2"
       type: query
+=======
+      value: Bearer 37|UVHrriq00tt0feok4aeee9f5
+>>>>>>> 367308b5ebaf4711d63eb7a5485c69c9d5d142c0
   body:
     type: json
     data: |-

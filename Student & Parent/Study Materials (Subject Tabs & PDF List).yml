@@ -1,7 +1,7 @@
 info:
   name: Study Materials (Subject Tabs & PDF List)
   type: http
-  seq: 15
+  seq: 14
 
 http:
   method: GET
@@ -12,7 +12,11 @@ http:
     - name: Content-Type
       value: application/json
     - name: Authorization
+<<<<<<< HEAD
       value: Bearer 4|kUF1lY7Ff95HtTof86b0d056
+=======
+      value: Bearer 42|BHTvtClczLpo37gn4f053e7e
+>>>>>>> 367308b5ebaf4711d63eb7a5485c69c9d5d142c0
   params:
     - name: page
       value: "1"
