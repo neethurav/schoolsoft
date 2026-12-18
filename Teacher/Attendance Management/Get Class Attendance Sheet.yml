@@ -12,7 +12,7 @@ http:
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 60|G0rwq0B8fScRO5iA3b07af5e
+      value: Bearer 3Bearer 60|G0rwq0B8fScRO5iA3b07af5e
   params:
     - name: class_id
       value: "2"

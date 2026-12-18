@@ -1,7 +1,7 @@
 info:
   name: Complaint Register & "My Complaints" Feed
   type: http
-  seq: 15
+  seq: 16
 
 http:
   method: GET

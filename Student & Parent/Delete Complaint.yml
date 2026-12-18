@@ -1,7 +1,7 @@
 info:
   name: Delete Complaint
   type: http
-  seq: 17
+  seq: 18
 
 http:
   method: POST

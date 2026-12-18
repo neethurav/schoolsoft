@@ -32,7 +32,6 @@ http:
 
       // ==============================================================================
       // 2. TEACHER LOGIN (Uncomment to test)
-<<<<<<< HEAD
       // ==============================================================================
       {
         "role": "2",
@@ -44,26 +43,13 @@ http:
         "model_name": "iPhone 13 Pro",
         "model_version": "iOS 17.2"
       }
-=======
-      // // ==============================================================================
-      // {
-      //   "role": "2",
-      //   "login": "TCH001", 
-      //   "password": "password", 
-      //   "fcm_token": "sample_fcm_token_teacher",
-      //   "app_version": "1.0.0",
-      //   "model": "iPhone14,2",
-      //   "model_name": "iPhone 13 Pro",
-      //   "model_version": "iOS 17.2"
-      // }
->>>>>>> 367308b5ebaf4711d63eb7a5485c69c9d5d142c0
 
       // ==============================================================================
       // 3. DRIVER LOGIN (Uncomment to test)
       // ==============================================================================
       // {
       //   "role": "4",
-      //   "login": "9876543220", // Registered Mobile Number
+      //   "login": "9495871241", // Registered Mobile Number
       //   "password": "password", // Password or PIN
       //   "fcm_token": "sample_fcm_token_driver",
       //   "app_version": "1.0.0",
