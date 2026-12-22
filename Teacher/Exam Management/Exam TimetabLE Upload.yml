@@ -1,0 +1,31 @@
+info:
+  name: Exam TimetabLE Upload
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: https://neethu.astradevelops.in/school/public/api/teacher/exams/upload
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer 77|gnJ6Odzqwhy1wPmT9fb412f3
+  body:
+    type: json
+    data: |-
+      {
+        "exam_id": "1",
+        "class_id": "1",
+        "section_id": "1",
+        "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA..."
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

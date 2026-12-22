@@ -1,0 +1,31 @@
+info:
+  name: Exams List & Next Exam
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: https://neethu.astradevelops.in/school/public/api/teacher/exams
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer 77|gnJ6Odzqwhy1wPmT9fb412f3
+  body:
+    type: json
+    data: |-
+      {
+        "class_id": "1",
+        "section_id": "1"
+      }
+      // https://neethu.astradevelops.in/school/public/api/teacher/exams
+      // https://neethu.astradevelops.in/school/public/api/teacher/exams?term_id=1
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
