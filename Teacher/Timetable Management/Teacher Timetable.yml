@@ -1,0 +1,29 @@
+info:
+  name: Teacher Timetable
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: https://neethu.astradevelops.in/school/public/api/teacher/timetable
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer 3|lg7GfNX5hnCfPE5sUCozBymaiAd9BvyZA2au7vtl94a1502b
+  body:
+    type: json
+    data: |-
+      {
+        "class_id": "1",
+        "section_id": "1"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

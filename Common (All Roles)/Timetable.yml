@@ -12,7 +12,7 @@ http:
     - name: Content-Type
       value: application/json
     - name: Authorization
-      value: Bearer 4|kUF1lY7Ff95HtTof86b0d056
+      value: Bearer 77|gnJ6Odzqwhy1wPmT9fb412f3
   body:
     type: json
     data: |-
