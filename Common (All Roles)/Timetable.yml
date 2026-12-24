@@ -1,7 +1,7 @@
 info:
   name: Timetable
   type: http
-  seq: 4
+  seq: 3
 
 http:
   method: GET

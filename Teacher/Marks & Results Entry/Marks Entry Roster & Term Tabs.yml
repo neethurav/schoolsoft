@@ -1,11 +1,11 @@
 info:
   name: Marks Entry Roster & Term Tabs
   type: http
-  seq: 2
+  seq: 1
 
 http:
   method: POST
-  url: https://neethu.astradevelops.in/school/public/api/teacher/results/entry?term_id=1
+  url: https://neethu.astradevelops.in/school/public/api/teacher/results/entry
   headers:
     - name: Accept
       value: application/json
@@ -13,21 +13,18 @@ http:
       value: application/json
     - name: Authorization
       value: Bearer 60|G0rwq0B8fScRO5iA3b07af5e
-  params:
-    - name: term_id
-      value: "1"
-      type: query
   body:
     type: json
     data: |-
       {
-        "exam_id": 1,
-        "class_id": 1,
-        "section_id": 1,
-        "subject_id": 1
+        "class_id": "1",
+        "section_id": "1",
+        "term_id": "1",
+        "exam_id": "1",
+        "subject_id": "2"
       }
-      //POST {{base_url}}/teacher/results/entry(falling back to the first active term if neither is provided).
-      //POST {{base_url}}/teacher/results/entry?term_id=2
+      //On initial screen open, only class_id and section_id are required — term_id, exam_id, and subject_id are optional and default to the first term/exam/subject.
+      //is_published ("1" to lock saving)
 
 settings:
   encodeUrl: true

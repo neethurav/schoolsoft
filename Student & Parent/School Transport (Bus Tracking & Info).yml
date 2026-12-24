@@ -1,7 +1,7 @@
 info:
   name: School Transport (Bus Tracking & Info)
   type: http
-  seq: 13
+  seq: 12
 
 http:
   method: GET

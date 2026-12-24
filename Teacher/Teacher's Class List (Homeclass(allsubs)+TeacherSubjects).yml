@@ -1,7 +1,7 @@
 info:
-  name: Teacher's Class List
+  name: Teacher's Class List (Homeclass(allsubs)+TeacherSubjects)
   type: http
-  seq: 3
+  seq: 2
 
 http:
   method: GET
